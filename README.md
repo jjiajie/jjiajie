@@ -31,13 +31,13 @@ Business-focused retail data analysis exploring **weekday patterns, promotions, 
 
 🔗 [View Project](https://github.com/jjiajie/rossmann-retail-sales-analytics)
 
-### 🔬 STM Molecular Image Classification
+## 🔬 STM Molecular Image Classification
 
-Computer vision project involving **STM image processing, molecule segmentation, manual labelling, and CNN-based image classification**.
+Computer vision project involving **STM image processing, molecule segmentation, manual labelling, and automated molecular classification** using CNN and ResNet-10 models.
 
-**Highlights:** Molecule segmentation · Parameter tuning · Manual labelling · Class-balanced CNN training · Classification diagnostics  
+**Highlights:** Molecule segmentation · Parameter tuning · Manual labelling · Four-layer CNN · ResNet-10 · External-scan evaluation · Confusion matrices · Prediction overlays  
 **Tech:** Python · PyTorch · NumPy · Pandas · Matplotlib  
-**Status:** 🚧 Ongoing
+**Status:** ✅ Completed
 
 🔗 [View Project](https://github.com/jjiajie/stm-molecular-image-classification)
 
