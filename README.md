@@ -70,5 +70,3 @@ Computer vision project involving **STM image processing, molecule segmentation,
 [![Email](https://img.shields.io/badge/Email-jiajiezhu06%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jiajiezhu06@gmail.com)
 [![Email](https://img.shields.io/badge/Email-13915229111%40qq.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:13915229111@qq.com)
 [![WeChat](https://img.shields.io/badge/WeChat-j1e41888-07C160?style=for-the-badge&logo=wechat&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-jiajiezhu06%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:jiajiezhu06@gmail.com)
-![WeChat](https://img.shields.io/badge/WeChat-j1e41888-07C160?style=flat&logo=wechat&logoColor=white)
